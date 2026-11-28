@@ -1,0 +1,17 @@
+{
+    "comparison_method": "Common stratified 60/20/20 split",
+    "random_state": 42,
+    "features": [
+        "age",
+        "gender_code",
+        "creatinine_mg_dl",
+        "bun_mg_dl",
+        "potassium_mmol_l",
+        "phosphorus_mg_dl",
+        "albumin_g_dl"
+    ],
+    "median_imputation_threshold": 0.48999999999999977,
+    "complete_case_threshold": 0.5099999999999998,
+    "common_validation_participants": 1181,
+    "common_test_participants": 1160
+}

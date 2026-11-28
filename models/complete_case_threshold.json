@@ -1,0 +1,13 @@
+{
+    "model_name": "Gradient Boosting Complete Case",
+    "threshold": 0.5499999999999998,
+    "features": [
+        "age",
+        "gender_code",
+        "creatinine_mg_dl",
+        "bun_mg_dl",
+        "potassium_mmol_l",
+        "phosphorus_mg_dl",
+        "albumin_g_dl"
+    ]
+}

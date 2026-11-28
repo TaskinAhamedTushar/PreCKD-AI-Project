@@ -1,0 +1,96 @@
+{
+    "model_name": "Gradient Boosting",
+    "target_definition": "UACR >= 30 mg/g",
+    "features": [
+        "age",
+        "gender_code",
+        "creatinine_mg_dl",
+        "bun_mg_dl",
+        "potassium_mmol_l",
+        "phosphorus_mg_dl",
+        "albumin_g_dl"
+    ],
+    "data_split": {
+        "training_rows": 4578,
+        "validation_rows": 1527,
+        "test_rows": 1527
+    },
+    "cross_validation": {
+        "folds": 5,
+        "mean_roc_auc": 0.6698495192245857,
+        "all_models": {
+            "Logistic Regression": 0.6145815933602863,
+            "Random Forest": 0.6675430576448829,
+            "Gradient Boosting": 0.6698495192245857
+        }
+    },
+    "threshold": 0.17000000000000004,
+    "calibration_method": "sigmoid",
+    "test_metrics": {
+        "threshold": 0.17000000000000004,
+        "accuracy": 0.7845448592010478,
+        "precision": 0.2743682310469314,
+        "recall_sensitivity": 0.37254901960784315,
+        "specificity": 0.8480725623582767,
+        "f1_score": 0.316008316008316,
+        "roc_auc": 0.6932680479599247,
+        "pr_auc": 0.31905380394032473,
+        "brier_score": 0.10594497894827648,
+        "confusion_matrix": [
+            [
+                1122,
+                201
+            ],
+            [
+                128,
+                76
+            ]
+        ]
+    },
+    "calibration_metrics": {
+        "brier_score": 0.10594497894827648,
+        "log_loss": 0.3600900990326203,
+        "calibration_intercept": 0.19352964840277548,
+        "calibration_slope": 1.1202299186579983
+    },
+    "bootstrap_95_percent_confidence_intervals": {
+        "accuracy": {
+            "lower_95": 0.7662082514734774,
+            "upper_95": 0.8035363457760314
+        },
+        "precision": {
+            "lower_95": 0.2338874233331135,
+            "upper_95": 0.3195181199438789
+        },
+        "recall_sensitivity": {
+            "lower_95": 0.3088235294117647,
+            "upper_95": 0.4411764705882353
+        },
+        "specificity": {
+            "lower_95": 0.8284013605442176,
+            "upper_95": 0.8662131519274376
+        },
+        "f1_score": {
+            "lower_95": 0.2677071272493014,
+            "upper_95": 0.3670103092783505
+        },
+        "roc_auc": {
+            "lower_95": 0.660040775569487,
+            "upper_95": 0.7317275058171416
+        },
+        "pr_auc": {
+            "lower_95": 0.2693642575631258,
+            "upper_95": 0.37863677730020096
+        },
+        "brier_score": {
+            "lower_95": 0.10190804294323426,
+            "upper_95": 0.10976257857717546
+        }
+    },
+    "test_class_distribution": {
+        "negative": 1323,
+        "positive": 204
+    },
+    "research_only": true,
+    "clinical_validation_completed": false
+}

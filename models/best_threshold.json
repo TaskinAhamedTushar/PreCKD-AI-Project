@@ -1,0 +1,7 @@
+{
+    "model_name": "Gradient Boosting",
+    "threshold": 0.17000000000000004,
+    "calibration_method": "sigmoid",
+    "target_definition": "UACR >= 30 mg/g",
+    "research_only": true
+}

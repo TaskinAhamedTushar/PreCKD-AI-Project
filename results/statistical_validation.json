@@ -1,0 +1,130 @@
+{
+    "test_participants": 1160,
+    "bootstrap_iterations_requested": 2000,
+    "bootstrap_iterations_valid": 2000,
+    "confidence_level": "95%",
+    "median_imputation_metrics": {
+        "accuracy": 0.6853448275862069,
+        "precision": 0.24817518248175183,
+        "recall": 0.6455696202531646,
+        "f1_score": 0.3585237258347979,
+        "specificity": 0.6916167664670658,
+        "roc_auc": 0.7099787766239672,
+        "pr_auc": 0.3540386425785862
+    },
+    "complete_case_metrics": {
+        "accuracy": 0.7241379310344828,
+        "precision": 0.2603550295857988,
+        "recall": 0.5569620253164557,
+        "f1_score": 0.3548387096774194,
+        "specificity": 0.7504990019960079,
+        "roc_auc": 0.7061920462871725,
+        "pr_auc": 0.3648837300085135
+    },
+    "confidence_intervals": {
+        "Median Imputation": {
+            "accuracy": {
+                "lower_95_ci": 0.6586206896551724,
+                "upper_95_ci": 0.7120905172413792
+            },
+            "precision": {
+                "lower_95_ci": 0.204936766034327,
+                "upper_95_ci": 0.2891840345409687
+            },
+            "recall": {
+                "lower_95_ci": 0.567741935483871,
+                "upper_95_ci": 0.7168674698795181
+            },
+            "f1_score": {
+                "lower_95_ci": 0.30650978297426157,
+                "upper_95_ci": 0.4057106120241942
+            },
+            "specificity": {
+                "lower_95_ci": 0.6627216008521647,
+                "upper_95_ci": 0.720001978239367
+            },
+            "roc_auc": {
+                "lower_95_ci": 0.6643810738308966,
+                "upper_95_ci": 0.755098835407152
+            },
+            "pr_auc": {
+                "lower_95_ci": 0.2838755391215447,
+                "upper_95_ci": 0.4296737292876103
+            }
+        },
+        "Complete Case": {
+            "accuracy": {
+                "lower_95_ci": 0.6982758620689655,
+                "upper_95_ci": 0.7491379310344828
+            },
+            "precision": {
+                "lower_95_ci": 0.21255898650460275,
+                "upper_95_ci": 0.3076923076923077
+            },
+            "recall": {
+                "lower_95_ci": 0.47848877980364657,
+                "upper_95_ci": 0.6335403726708074
+            },
+            "f1_score": {
+                "lower_95_ci": 0.2987538395214744,
+                "upper_95_ci": 0.40657254594562353
+            },
+            "specificity": {
+                "lower_95_ci": 0.7227710383650977,
+                "upper_95_ci": 0.7763319399315711
+            },
+            "roc_auc": {
+                "lower_95_ci": 0.6605084029536987,
+                "upper_95_ci": 0.7522618696826558
+            },
+            "pr_auc": {
+                "lower_95_ci": 0.29303689601450056,
+                "upper_95_ci": 0.4414276603257037
+            }
+        }
+    },
+    "paired_metric_differences": {
+        "accuracy": {
+            "observed_difference": -0.03879310344827591,
+            "lower_95_ci": -0.05603448275862066,
+            "upper_95_ci": -0.020689655172413834
+        },
+        "precision": {
+            "observed_difference": -0.012179847104046987,
+            "lower_95_ci": -0.032859040259794525,
+            "upper_95_ci": 0.00932846329523291
+        },
+        "recall": {
+            "observed_difference": 0.08860759493670889,
+            "lower_95_ci": 0.04136523574947218,
+            "upper_95_ci": 0.14203296703296686
+        },
+        "f1_score": {
+            "observed_difference": 0.00368501615737854,
+            "lower_95_ci": -0.022883050404795255,
+            "upper_95_ci": 0.03332210038769441
+        },
+        "specificity": {
+            "observed_difference": -0.05888223552894212,
+            "lower_95_ci": -0.07730632847089756,
+            "upper_95_ci": -0.04035234866884277
+        },
+        "roc_auc": {
+            "observed_difference": 0.0037867303367947747,
+            "lower_95_ci": -0.009186538244434411,
+            "upper_95_ci": 0.017189017180696833
+        },
+        "pr_auc": {
+            "observed_difference": -0.010845087429927291,
+            "lower_95_ci": -0.02293888002049866,
+            "upper_95_ci": 0.000452491795949813
+        }
+    },
+    "mcnemar_test": {
+        "median_only_correct": 32,
+        "complete_case_only_correct": 77,
+        "discordant_pairs": 109,
+        "p_value": 1.938048409366411e-05
+    },
+    "interpretation_note": "Paired bootstrap confidence intervals quantify uncertainty on this test sample. McNemar tests paired classification error differences. Neither establishes clinical utility."
+}
